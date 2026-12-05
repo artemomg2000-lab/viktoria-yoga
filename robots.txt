@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://artemomg2000-lab.github.io/viktoria-yoga/sitemap.xml
